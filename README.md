@@ -69,8 +69,13 @@ product-based company interview preparation.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harika-vanum/leetcode-java/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/harika-vanum/leetcode-java/tree/main/0014-longest-common-prefix/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0876-middle-of-the-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0876-middle-of-the-linked-list/) | Easy |
 <!---LeetCode Topics End-->
