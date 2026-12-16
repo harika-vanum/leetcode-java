@@ -44,6 +44,7 @@ product-based company interview preparation.
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/harika-vanum/leetcode-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0217-contains-duplicate](https://github.com/harika-vanum/leetcode-java/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/harika-vanum/leetcode-java/tree/main/0242-valid-anagram/) | Easy |
 ## Sorting
@@ -69,6 +70,7 @@ product-based company interview preparation.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harika-vanum/leetcode-java/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0141-linked-list-cycle](https://github.com/harika-vanum/leetcode-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
@@ -77,5 +79,10 @@ product-based company interview preparation.
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/harika-vanum/leetcode-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0876-middle-of-the-linked-list/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/harika-vanum/leetcode-java/tree/main/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
