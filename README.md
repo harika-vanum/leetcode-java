@@ -82,6 +82,7 @@ product-based company interview preparation.
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/harika-vanum/leetcode-java/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/harika-vanum/leetcode-java/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0024-swap-nodes-in-pairs](https://github.com/harika-vanum/leetcode-java/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0092-reverse-linked-list-ii](https://github.com/harika-vanum/leetcode-java/tree/main/0092-reverse-linked-list-ii/) | Medium |
@@ -95,6 +96,11 @@ product-based company interview preparation.
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/harika-vanum/leetcode-java/tree/main/0002-add-two-numbers/) | Medium |
 | [0024-swap-nodes-in-pairs](https://github.com/harika-vanum/leetcode-java/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0143-reorder-list](https://github.com/harika-vanum/leetcode-java/tree/main/0143-reorder-list/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/harika-vanum/leetcode-java/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
