@@ -94,6 +94,7 @@ product-based company interview preparation.
 | [0138-copy-list-with-random-pointer](https://github.com/harika-vanum/leetcode-java/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/harika-vanum/leetcode-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0143-reorder-list](https://github.com/harika-vanum/leetcode-java/tree/main/0143-reorder-list/) | Medium |
+| [0206-reverse-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0206-reverse-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/harika-vanum/leetcode-java/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Floyd's Cycle Finding Algorithm
@@ -106,6 +107,7 @@ product-based company interview preparation.
 | [0002-add-two-numbers](https://github.com/harika-vanum/leetcode-java/tree/main/0002-add-two-numbers/) | Medium |
 | [0024-swap-nodes-in-pairs](https://github.com/harika-vanum/leetcode-java/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0143-reorder-list](https://github.com/harika-vanum/leetcode-java/tree/main/0143-reorder-list/) | Medium |
+| [0206-reverse-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0206-reverse-linked-list/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
