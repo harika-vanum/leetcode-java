@@ -93,6 +93,7 @@ product-based company interview preparation.
 | [0141-linked-list-cycle](https://github.com/harika-vanum/leetcode-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0143-reorder-list](https://github.com/harika-vanum/leetcode-java/tree/main/0143-reorder-list/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/harika-vanum/leetcode-java/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -107,6 +108,7 @@ product-based company interview preparation.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/harika-vanum/leetcode-java/tree/main/0002-add-two-numbers/) | Medium |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/harika-vanum/leetcode-java/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
