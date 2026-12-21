@@ -40,6 +40,7 @@ product-based company interview preparation.
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/harika-vanum/leetcode-java/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harika-vanum/leetcode-java/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0169-majority-element](https://github.com/harika-vanum/leetcode-java/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/harika-vanum/leetcode-java/tree/main/0217-contains-duplicate/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -47,11 +48,13 @@ product-based company interview preparation.
 | [0138-copy-list-with-random-pointer](https://github.com/harika-vanum/leetcode-java/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/harika-vanum/leetcode-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/harika-vanum/leetcode-java/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0169-majority-element](https://github.com/harika-vanum/leetcode-java/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/harika-vanum/leetcode-java/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/harika-vanum/leetcode-java/tree/main/0242-valid-anagram/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/harika-vanum/leetcode-java/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/harika-vanum/leetcode-java/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/harika-vanum/leetcode-java/tree/main/0242-valid-anagram/) | Easy |
 ## String
@@ -127,6 +130,7 @@ product-based company interview preparation.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/harika-vanum/leetcode-java/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0169-majority-element](https://github.com/harika-vanum/leetcode-java/tree/main/0169-majority-element/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -139,4 +143,12 @@ product-based company interview preparation.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/harika-vanum/leetcode-java/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/harika-vanum/leetcode-java/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/harika-vanum/leetcode-java/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
