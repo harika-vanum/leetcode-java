@@ -66,6 +66,7 @@ product-based company interview preparation.
 | [0014-longest-common-prefix](https://github.com/harika-vanum/leetcode-java/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/harika-vanum/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 | [0242-valid-anagram](https://github.com/harika-vanum/leetcode-java/tree/main/0242-valid-anagram/) | Easy |
+| [0344-reverse-string](https://github.com/harika-vanum/leetcode-java/tree/main/0344-reverse-string/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -87,6 +88,7 @@ product-based company interview preparation.
 | [0142-linked-list-cycle-ii](https://github.com/harika-vanum/leetcode-java/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0143-reorder-list](https://github.com/harika-vanum/leetcode-java/tree/main/0143-reorder-list/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0344-reverse-string](https://github.com/harika-vanum/leetcode-java/tree/main/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/harika-vanum/leetcode-java/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Trie
