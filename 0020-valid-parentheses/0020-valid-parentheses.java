@@ -1,24 +1,21 @@
-import java.util.Stack;
 class Solution {
     public boolean isValid(String s) {
-        Map<Character, Character> map =new HashMap<>();
+        HashMap<Character,Character> map = new HashMap<>();
+        Stack<Character> stack = new Stack<>();
         map.put('}','{');
         map.put(')','(');
         map.put(']','[');
 
-        Stack<Character> stack = new Stack<>();
         for(char c : s.toCharArray()){
-            if(map.containsKey(c)){
-                char topele= stack.isEmpty()?'#':stack.pop();
-                if(topele != map.get(c)){
-                    return false;
-                }
-            }
-            else{
+            if(!map.containsKey(c)){
                 stack.push(c);
             }
+            else{
+                if(stack.isEmpty() || stack.pop() != map.get(c))
+                return false;
+            }
         }
-        return stack.isEmpty();
 
+        return stack.isEmpty();
     }
 }
