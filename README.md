@@ -68,6 +68,7 @@ product-based company interview preparation.
 | [0020-valid-parentheses](https://github.com/harika-vanum/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 | [0242-valid-anagram](https://github.com/harika-vanum/leetcode-java/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/harika-vanum/leetcode-java/tree/main/0344-reverse-string/) | Easy |
+| [0394-decode-string](https://github.com/harika-vanum/leetcode-java/tree/main/0394-decode-string/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -76,6 +77,7 @@ product-based company interview preparation.
 | [0150-evaluate-reverse-polish-notation](https://github.com/harika-vanum/leetcode-java/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/harika-vanum/leetcode-java/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0394-decode-string](https://github.com/harika-vanum/leetcode-java/tree/main/0394-decode-string/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -130,6 +132,7 @@ product-based company interview preparation.
 | [0143-reorder-list](https://github.com/harika-vanum/leetcode-java/tree/main/0143-reorder-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0394-decode-string](https://github.com/harika-vanum/leetcode-java/tree/main/0394-decode-string/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
