@@ -40,6 +40,7 @@ product-based company interview preparation.
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/harika-vanum/leetcode-java/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harika-vanum/leetcode-java/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0150-evaluate-reverse-polish-notation](https://github.com/harika-vanum/leetcode-java/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0169-majority-element](https://github.com/harika-vanum/leetcode-java/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/harika-vanum/leetcode-java/tree/main/0217-contains-duplicate/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/harika-vanum/leetcode-java/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -72,6 +73,7 @@ product-based company interview preparation.
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/harika-vanum/leetcode-java/tree/main/0020-valid-parentheses/) | Easy |
 | [0143-reorder-list](https://github.com/harika-vanum/leetcode-java/tree/main/0143-reorder-list/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/harika-vanum/leetcode-java/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/harika-vanum/leetcode-java/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Bracket Sequences
@@ -132,6 +134,7 @@ product-based company interview preparation.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/harika-vanum/leetcode-java/tree/main/0002-add-two-numbers/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/harika-vanum/leetcode-java/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/harika-vanum/leetcode-java/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
