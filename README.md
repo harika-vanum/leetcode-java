@@ -51,6 +51,7 @@ product-based company interview preparation.
 | [0141-linked-list-cycle](https://github.com/harika-vanum/leetcode-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/harika-vanum/leetcode-java/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0169-majority-element](https://github.com/harika-vanum/leetcode-java/tree/main/0169-majority-element/) | Easy |
+| [0202-happy-number](https://github.com/harika-vanum/leetcode-java/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/harika-vanum/leetcode-java/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/harika-vanum/leetcode-java/tree/main/0242-valid-anagram/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/harika-vanum/leetcode-java/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -91,6 +92,7 @@ product-based company interview preparation.
 | [0141-linked-list-cycle](https://github.com/harika-vanum/leetcode-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/harika-vanum/leetcode-java/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0143-reorder-list](https://github.com/harika-vanum/leetcode-java/tree/main/0143-reorder-list/) | Medium |
+| [0202-happy-number](https://github.com/harika-vanum/leetcode-java/tree/main/0202-happy-number/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/harika-vanum/leetcode-java/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0344-reverse-string](https://github.com/harika-vanum/leetcode-java/tree/main/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/harika-vanum/leetcode-java/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -123,6 +125,7 @@ product-based company interview preparation.
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/harika-vanum/leetcode-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/harika-vanum/leetcode-java/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0202-happy-number](https://github.com/harika-vanum/leetcode-java/tree/main/0202-happy-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -138,6 +141,7 @@ product-based company interview preparation.
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/harika-vanum/leetcode-java/tree/main/0002-add-two-numbers/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/harika-vanum/leetcode-java/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0202-happy-number](https://github.com/harika-vanum/leetcode-java/tree/main/0202-happy-number/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/harika-vanum/leetcode-java/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
