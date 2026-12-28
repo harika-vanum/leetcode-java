@@ -39,6 +39,7 @@ product-based company interview preparation.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/harika-vanum/leetcode-java/tree/main/0014-longest-common-prefix/) | Easy |
+| [0015-3sum](https://github.com/harika-vanum/leetcode-java/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harika-vanum/leetcode-java/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/harika-vanum/leetcode-java/tree/main/0027-remove-element/) | Easy |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/harika-vanum/leetcode-java/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
@@ -61,6 +62,7 @@ product-based company interview preparation.
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/harika-vanum/leetcode-java/tree/main/0015-3sum/) | Medium |
 | [0169-majority-element](https://github.com/harika-vanum/leetcode-java/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/harika-vanum/leetcode-java/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/harika-vanum/leetcode-java/tree/main/0242-valid-anagram/) | Easy |
@@ -92,6 +94,7 @@ product-based company interview preparation.
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/harika-vanum/leetcode-java/tree/main/0015-3sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/harika-vanum/leetcode-java/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harika-vanum/leetcode-java/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/harika-vanum/leetcode-java/tree/main/0027-remove-element/) | Easy |
