@@ -154,6 +154,7 @@ product-based company interview preparation.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/harika-vanum/leetcode-java/tree/main/0002-add-two-numbers/) | Medium |
+| [0007-reverse-integer](https://github.com/harika-vanum/leetcode-java/tree/main/0007-reverse-integer/) | Medium |
 | [0013-roman-to-integer](https://github.com/harika-vanum/leetcode-java/tree/main/0013-roman-to-integer/) | Easy |
 | [0029-divide-two-integers](https://github.com/harika-vanum/leetcode-java/tree/main/0029-divide-two-integers/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/harika-vanum/leetcode-java/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
