@@ -61,6 +61,7 @@ product-based company interview preparation.
 | [0217-contains-duplicate](https://github.com/harika-vanum/leetcode-java/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/harika-vanum/leetcode-java/tree/main/0242-valid-anagram/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/harika-vanum/leetcode-java/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/harika-vanum/leetcode-java/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -79,6 +80,7 @@ product-based company interview preparation.
 | [0242-valid-anagram](https://github.com/harika-vanum/leetcode-java/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/harika-vanum/leetcode-java/tree/main/0344-reverse-string/) | Easy |
 | [0394-decode-string](https://github.com/harika-vanum/leetcode-java/tree/main/0394-decode-string/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/harika-vanum/leetcode-java/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
